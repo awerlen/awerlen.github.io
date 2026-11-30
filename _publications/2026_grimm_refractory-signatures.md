@@ -5,8 +5,8 @@ date: 2026-10-30
 first_author: false
 preprint: false
 authors: "Grimm S. L., Steinmeyer M.-L., Werlen A., Dorn C., Schlichting H. E., & Young E. D."
-journal: "Accepted for publication in the Astrophysical Journal"
-venue: "arXiv"
-doi: "10.48550/arXiv.2605.07833"
-paperurl: "http://arxiv.org/abs/2605.07833"
+journal: "The Astrophysical Journal"
+volume: "1012"
+page: "240"
+doi: "10.3847/1538-4357/aebc48"
 ---
