@@ -47,22 +47,22 @@ redirect_from:
   </aside>
 </section>
 
-<section class="home-section home-section--narrow home-anchor-section">
+<section id="education" class="home-section home-section--narrow home-anchor-section">
   <h2>Education</h2>
   <div class="home-timeline">
     <div class="home-timeline__item">
       <span class="home-timeline__date">Present</span>
       <div>
-        <h3>University of California, Los Angeles</h3>
-        <p>PhD in Planetary Science</p>
+        <h3>PhD in Planetary Science</h3>
+        <p>University of California, Los Angeles</p>
         <p>Advisor: Prof. Edward D. Young</p>
       </div>
     </div>
     <div class="home-timeline__item">
       <span class="home-timeline__date">2023-2025</span>
       <div>
-        <h3>ETH Zurich</h3>
-        <p>MSc in Physics</p>
+        <h3>MSc in Physics</h3>
+        <p>ETH Zurich</p>
         <p>Thesis: <em>Investigating the Compositions of Planets in Global Chemical Equilibrium</em></p>
         <p>Advisors: Prof. Caroline Dorn &amp; Dr. Simon Grimm</p>
       </div>
@@ -70,8 +70,8 @@ redirect_from:
     <div class="home-timeline__item">
       <span class="home-timeline__date">2020-2023</span>
       <div>
-        <h3>University of Bern</h3>
-        <p>BSc in Physics &amp; Astronomy</p>
+        <h3>BSc in Physics &amp; Astronomy</h3>
+        <p>University of Bern</p>
         <p>Thesis: <em>The Importance of Jeans Escape on H-He Envelopes of Exoplanets Orbiting M-dwarfs</em></p>
         <p>Advisor: Prof. Christoph Mordasini</p>
       </div>
