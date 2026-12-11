@@ -1,5 +1,5 @@
 ---
-title: "The influence of hydrogen on core-formation in super-Earths and sub-Neptunes"
+title: "The Influence of Hydrogen on Core-Formation in Super-Earths and Sub-Neptunes"
 collection: talks
 type: "Contributed Talk"
 presentation_type: "talk"
