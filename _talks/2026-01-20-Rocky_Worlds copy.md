@@ -4,7 +4,7 @@ collection: talks
 type: "Contributed Talk"
 presentation_type: "talk"
 talk_category: "conference"
-event: "AGU Annual Meeting"
+event: "AGU 2026"
 date: 2026-12-09
 location: "San Francisco, United States"
 ---
